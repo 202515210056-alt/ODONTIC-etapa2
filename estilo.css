@@ -1,0 +1,463 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+--Branco-gelo :#C8D9EB;
+--Azul-claro:#A9D6E5;
+--Azul-médio:#0077B6;
+--Azul-hortelã :#B2F5EA;
+--Verde-água:#48C9B0;
+--Verde-menta :#38B2AC;
+--Cinza-suave:#E5E7EB;
+--Cinza-escuro:#2C3E50;
+--Cinza-chumbo:#2D3748;
+--verde-preto:#236357;
+--fonte-titulo:"Geologica", sans-serif;
+--fonte-texto:"Inter", sans-serif;
+
+}
+body{
+    font-family: var(--fonte-texto);
+}
+
+.container{
+  max-width:1200px;
+  margin:0 auto; /*cetro*/
+}
+
+#img{}
+#topo{
+    min-height: 600px;
+    padding: 20px 10px;
+    background-image: linear-gradient( to top, var(--Verde-água ), var(--verde-preto)) ;
+}
+.grid-topo > h2 {
+    font-size: 6.2rem;
+    font-size: calc(4vw + 2rem);
+}
+#menu-topo{
+    grid-column: 2/4;
+}
+
+#menu-hamburguer {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    font-size: 2.5rem;
+    color: white;
+    cursor: pointer;
+    z-index: 1100;
+}
+.grid-topo > h2{
+    grid-column: 1/3;
+    align-self: center;
+    font-family: var(--fonte-titulo);
+    font-size: 6.2rem; 
+    font-weight: 900;
+    text-align: center;
+    color: var(--Cinza-chumbo);
+    line-height :100% ;
+    text-shadow: 4px 8px 10px #00000060; /*sombra*/
+}
+.grid-topo > h2 > span{
+    position: absolute;
+    width: 40px;
+    top: 50%;
+    left: 50%;
+    
+}
+#menu-topo > ul{
+    display:flex;
+list-style: none; /*tirar as bolinhas do menu*/
+justify-content: space-around; /*distribuir elementos*/
+align-items: center; /*x*/
+height: 100%;
+}
+#menu-topo a {
+     font-size: 1.5rem;
+     font-family:  var(--fonte-titulo);
+     color: white; 
+     text-decoration: none; /*tirara as linhas do menu */
+     padding-bottom: 5px;
+}
+#menu-topo a:hover{  /*quando passar por cima */
+    color:var(--Azul-médio);
+    text-decoration: underline; 
+    
+}
+#menu-topo .atual{
+    color:var(--Azul-médio);
+}
+    
+#info{
+    background-color: var(--Verde-menta);
+    min-height: 370px;
+    padding: 20px 10px;
+}
+#info h3 {
+    color: var(--Cinza-escuro);
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.2);
+}
+
+#info  .icones{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);  /* alinhar os elementos*/
+    margin: 20px;
+}
+.icones article{
+    max-width: 300px;
+    display: flex; /* alinhar os elementos*/flex-direction: column;
+    justify-content: space-around;  /* alinhar os elementos x para o inicio*/
+    align-items: center;
+}
+.icones h4{
+    text-align: center;
+    font-size: 1rem;
+    color: white;
+    font-weight: 900;
+    margin-top:20px;
+}
+#agendamento{
+    background-color:white ;
+    grid-template-rows: 138px auto auto auto;
+    min-height: 660px;
+    padding: 20px 10px;
+
+}
+#agendamento h3{
+    font-family: var(--fonte-titulo);
+    font-size: 2.5rem;
+    font-weight: 900;
+    color:var(--Cinza-chumbo);
+    margin:20px 0px;
+    }
+    .procedimentos{
+           display:grid;
+           grid-template-columns:repeat(4,1fr) ;
+           margin-top: 50px;
+    }
+    .procedimentos > article{
+           display:grid;
+           grid-template-columns:1fr;
+           grid-template-rows: 220px auto auto auto;
+           justify-items: center;
+           text-align: center;
+           align-items: end;
+           gap: 10px; /*espaço entre elementos*/
+    }
+.procedimentos h4 > a{
+    font-size: 1.5rem;
+    color:var(--Verde-menta);
+    font-family: var(--fonte-titulo);
+    font-weight: 900;
+    text-align: center;
+    text-decoration: none;
+}
+.procedimentos   p{
+font-size: 1.4rem;
+color: var(--Cinza-chumbo);
+text-align: center;
+margin-bottom: 30px;
+
+}
+.bt{
+    background-color: var(--Verde-menta);
+    color: var(--Azul-hortelã);
+    border-radius:5px;
+    font-size: 2rem;
+    box-shadow: 0px 4px 4px #00000025; ;
+    text-decoration: none;
+    padding: 10px 20px;
+
+}
+.bt:hover{
+    background-color: var(--Azul-hortelã); 
+    color: var(--Verde-menta);
+}
+#Quemsou {
+    background-color: var(--Branco-gelo);
+    padding: 20px 10px;
+    /* Remover min-width para permitir a adaptação em telas muito pequenas */
+}
+
+.grid-quemsou {
+     display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    align-items: center;
+}
+
+#Quemsou p{
+   text-align: center;
+    font-size: 2rem;
+    font-family: var(--fonte-titulo);
+}
+
+#Quemsou h3 {
+    font-family: var(--fonte-titulo);
+    font-size: 2.5rem;
+    font-weight: 900;
+    text-align:left;
+    color: var(--Cinza-chumbo);
+    margin: 20px 0;
+    grid-column: span 2; /* Para o título ocupar toda a largura em telas menores */
+}
+
+#bt-branco{
+   background-color: var(--Cinza-chumbo); 
+    color: var(--Branco-gelo);
+    border-radius:5px;
+    font-size: 2rem;
+    box-shadow: 0px 4px 4px #00000025; ;
+    text-decoration: none;
+    padding: 10px 20px;
+    margin-bottom:0px;
+    margin-top: 3px;
+
+}
+#bt-branco:hover{
+    background-color: var(--Cinza-suave); 
+    color: var(--Cinza-chumbo);
+}
+
+/* Imagem responsiva */
+#Quemsou img {
+    width: 100%;
+justify-items: end;
+}
+
+
+/* Responsividade para Tablet (max-width: 768px) */
+@media (max-width: 768px) {
+    .grid-quemsou {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    #Quemsou h3 {
+        grid-column: 1;
+        text-align: center;
+    }
+
+    #Quemsou img {
+        width: 80%;
+        margin: 0 auto;
+    }
+}
+
+#menu{
+    max-width: 100px;
+    align-items: end;
+    justify-content: center;
+}
+
+/* Responsividade para Mobile (max-width: 425px) */
+@media (max-width: 425px) {
+
+    #Quemsou {
+        padding: 15px; /* Reduz o padding para telas menores */
+    }
+
+    #Quemsou h3 {
+        font-size: 1.8rem; /* Diminui o tamanho da fonte */
+        margin: 15px 0; /* Ajusta a margem */
+        text-align: center;
+    }
+
+    #Quemsou img {
+        grid-column: 1 / 2; /* Imagem ocupa toda a largura disponível */
+        width: 100%; /* Garante que a imagem ocupe 100% da largura */
+  }
+}
+
+#nossaclinica{
+    min-height: 540px; /* altura mínima */
+    background-color: var(--Azul-médio); /* fundo azul forte */
+    color: white; /* cor padrão do texto nesta seção */
+    padding: 10px 20px; /* espaçamento interno */
+}
+
+/* Título dentro de #nossaclinica (parecido com outros títulos) */
+#nossaclinica h3{
+    font-family: var(--fonte-titulo); /* fonte de título */
+    font-size: 2.5rem; /* tamanho do título */
+    font-weight: 900; /* negrito */
+    color:var(--Cinza-chumbo); /* cor do título (embora a seção tenha color:white) */
+    margin:7px 0px; /* margem vertical */
+    grid-column:1/3; /* ocupar colunas 1 e 2 (quando estiver em grid) */
+    text-align: left; /* alinhamento do texto */
+    margin-left: 0; /* zera margem esquerda */
+}
+
+.grid-nossaclinica{
+    display: grid; 
+    grid-template-columns: 1fr 1fr;
+    justify-items: center;
+    align-items: center;
+}
+
+
+#img{
+    display:block; 
+   margin: 0 auto;
+   width: 80%;
+    
+}
+
+/* Parágrafo dentro da grid da nossa clínica */
+.grid-nossaclinica p{
+    line-height: 1.1; /* espaçamento entre linhas */
+    margin-bottom: 8px; /* margem inferior */
+    font-size: 1.48rem; /* tamanho da fonte */
+    color: white; /* cor do texto (contrasta com o fundo azul) */
+    width: 75%; /* limita largura do parágrafo */
+}
+
+/* Rodapé */
+#rodape{
+    background-color: var(--Cinza-chumbo); /* fundo escuro para o rodapé */
+    min-height: 380px; /* altura mínima do rodapé */
+    background-image: url(imagens/DENTINHO\ FINAL.png); /* imagem decorativa no rodapé */
+    background-repeat: no-repeat; /* não repetir a imagem */
+    background-position: bottom right; /* posiciona a imagem no canto inferior direito */
+    background-size: 300px auto; /* define tamanho da imagem de fundo */
+    padding-right: 50px; /* espaço à direita do conteúdo (para não colidir com imagem) */
+}
+
+/* Grid interno do rodapé */
+.grid-rodape{
+    display: grid; /* usa grid */
+    grid-template-columns: 1fr 1fr; /* duas colunas */
+    align-items: center; /* alinha conteúdo verticalmente ao centro */
+    justify-content: space-between; /* distribui espaço entre colunas */
+    height:350px; /* altura do grid do rodapé */
+    padding: 0 150px; /* espaçamento horizontal interno */
+}
+
+/* Área interna genérica (páginas internas) */
+.area-interna{
+    min-height: 600px; /* altura mínima */
+    padding: 10px 20px; /* espaçamento interno */
+}
+
+/* Título dentro de áreas internas */
+.area-interna h3{
+    font-family: var(--fonte-titulo); /* fonte de título */
+    font-size: 2.5rem; /* tamanho do título */
+    font-weight: 900; /* negrito */
+    color:var(--verde-preto); /* cor do título */
+    margin:7px 0px; /* margem vertical */
+}
+
+/* Parágrafos em áreas internas */
+.area-interna p{
+    font-size: 1.45rem; /* tamanho do texto */
+    color: var(--Cinza-chumbo); /* cor do texto */
+    line-height: 150%; /* altura da linha para legibilidade */
+    text-indent: 48px; /* identação da primeira linha (parágrafo) */
+    margin-bottom: 10px; /* margem inferior */
+    text-align: justify; /* justifica o texto por igual nas margens */
+}
+
+/* Imagem que aparece à esquerda com texto flutuando ao redor */
+.area-interna .img-esquerda{
+    width: 280px; /* largura da imagem */
+    border: 5px solid var(--Azul-claro); /* borda com cor azul claro */
+    border-radius: 10px; /* cantos arredondados */
+    margin: 10px; /* margem externa */
+    float: left; /* faz o texto fluir à direita da imagem */
+    max-height: 200px; /* altura máxima para controlar proporção */
+}
+
+/* Imagem que aparece à direita com texto flutuando ao redor */
+.area-interna .img-direita{
+    width: 280px; /* largura da imagem */
+    border: 5px solid var(--Azul-claro); /* borda */
+    border-radius: 10px; /* cantos arredondados */
+    margin: 10px; /* margem externa */
+    float: right; /* faz o texto fluir à esquerda da imagem */
+    max-height: 280px; /* altura máxima */
+}
+
+
+/* Outra área interna (variante) */
+.area-interna1{
+    min-height: 600px; /* altura mínima */
+    padding: 10px 20px; /* espaçamento interno */
+}
+
+/* Imagem variante à esquerda (possivelmente maior) */
+.area-interna1 .img-esquerda2{
+    width: 280px; /* largura da imagem */
+    border: 5px solid var(--Azul-claro); /* borda azul */
+    border-radius: 10px; /* cantos arredondados */
+    margin: 10px; /* margem externa */
+    float: left; /* flutua à esquerda */
+    max-height: 2000px; /* altura máxima alta (provavelmente deve ser menor) */
+}
+
+
+.redes{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+
+
+
+
+
+
+.form-contato {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+ 
+  .form-contato input,
+  .form-contato select,
+  .form-contato textarea {
+    padding: 10px;
+  }
+ 
+
+
+
+  #ctt{
+    background-color: var(--Verde-menta);
+    color: var(--verde-preto);
+    border-radius:5px;
+    font-size: 2rem;
+    box-shadow: 0px 4px 4px #00000025; ;
+    text-decoration: none;
+    max-width: 310px;
+    padding: 10px 20px;
+
+}
+#ctt:hover{
+    background-color: var(--Azul-hortelã); 
+    color: var(--Verde-menta);}
+
+
+     #voltar{
+    background-color: var(--Cinza-chumbo);
+    color: var(--Cinza-suave);
+    border-radius:5px;
+    font-size: 2rem;
+    box-shadow: 0px 4px 4px #00000025; ;
+    text-decoration: none;
+    max-width: 135px;
+    padding: 10px 20px;
+    justify-content: center;
+
+}
+#voltar:hover{
+    background-color: var(--Azul-hortelã); 
+    color: var(--Verde-menta);}
